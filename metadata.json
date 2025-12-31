@@ -1,0 +1,7 @@
+{
+  "name": "Copy of GUDI Chile",
+  "description": "Plataforma digital de salud mental con soporte IA 24/7 y agendamiento de psicólogos profesionales.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
